@@ -1,0 +1,25 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" rx="48" fill="#FFF7FB"/>
+  <rect x="52" y="52" width="1096" height="646" rx="40" fill="url(#paint0_linear)"/>
+  <circle cx="992" cy="162" r="96" fill="#F9A8D4" fill-opacity="0.45"/>
+  <rect x="110" y="126" width="400" height="498" rx="34" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="160" y="178" width="164" height="18" rx="9" fill="#FBCFE8"/>
+  <rect x="160" y="228" width="230" height="28" rx="14" fill="#111827"/>
+  <rect x="160" y="278" width="182" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="160" y="352" width="302" height="18" rx="9" fill="#FCE7F3"/>
+  <rect x="160" y="392" width="282" height="18" rx="9" fill="#FCE7F3"/>
+  <rect x="160" y="432" width="228" height="18" rx="9" fill="#FCE7F3"/>
+  <rect x="634" y="136" width="444" height="488" rx="38" fill="#FFF1F2"/>
+  <path d="M856 218C832 246 818 280 818 322V548H930V322C930 280 916 246 892 218L874 242H874L856 218Z" fill="#0F172A"/>
+  <path d="M852 196C852 184.954 860.954 176 872 176C883.046 176 892 184.954 892 196V232H852V196Z" fill="#F472B6"/>
+  <rect x="724" y="508" width="296" height="20" rx="10" fill="#F9A8D4"/>
+  <text x="160" y="150" fill="#DB2777" font-family="Arial, sans-serif" font-size="26" font-weight="700">PRISMA CULTURAL</text>
+  <text x="634" y="582" fill="#111827" font-family="Georgia, serif" font-size="52" font-weight="700">Moda y archivo</text>
+  <text x="634" y="626" fill="#475569" font-family="Arial, sans-serif" font-size="28">Pasarela, historia y cultura visual</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="108" y1="102" x2="1100" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FCE7F3"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,29 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" rx="48" fill="#EFF6FF"/>
+  <rect x="52" y="52" width="1096" height="646" rx="40" fill="url(#paint0_linear)"/>
+  <rect x="108" y="124" width="410" height="500" rx="34" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="160" y="176" width="182" height="18" rx="9" fill="#C4B5FD"/>
+  <rect x="160" y="226" width="242" height="28" rx="14" fill="#111827"/>
+  <rect x="160" y="276" width="168" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="160" y="350" width="302" height="18" rx="9" fill="#E9D5FF"/>
+  <rect x="160" y="390" width="278" height="18" rx="9" fill="#E9D5FF"/>
+  <rect x="160" y="430" width="238" height="18" rx="9" fill="#E9D5FF"/>
+  <rect x="640" y="128" width="444" height="506" rx="38" fill="#312E81"/>
+  <path d="M708 236L766 188L828 236V536H708V236Z" fill="#EEF2FF"/>
+  <path d="M846 196H966C993.614 196 1016 218.386 1016 246V478C1016 505.614 993.614 528 966 528H846V196Z" fill="#A78BFA"/>
+  <path d="M876 248H952V274H876V248Z" fill="#1E1B4B"/>
+  <path d="M876 300H952V326H876V300Z" fill="#1E1B4B"/>
+  <path d="M876 352H952V378H876V352Z" fill="#1E1B4B"/>
+  <circle cx="770" cy="274" r="18" fill="#312E81"/>
+  <circle cx="770" cy="354" r="18" fill="#312E81"/>
+  <circle cx="770" cy="434" r="18" fill="#312E81"/>
+  <text x="160" y="150" fill="#7C3AED" font-family="Arial, sans-serif" font-size="26" font-weight="700">PRISMA CULTURAL</text>
+  <text x="640" y="586" fill="#111827" font-family="Georgia, serif" font-size="52" font-weight="700">Festivales</text>
+  <text x="640" y="630" fill="#475569" font-family="Arial, sans-serif" font-size="28">La agenda que mueve la conversacion</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="106" y1="102" x2="1096" y2="664" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFCFF"/>
+      <stop offset="1" stop-color="#EDE9FE"/>
+    </linearGradient>
+  </defs>
+</svg>
